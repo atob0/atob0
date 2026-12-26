@@ -11,5 +11,7 @@ I have about a few months of experience with C++.
 ### Social Medias
 - TikTok: @adonthelarper
 - Email: developer.atob@gmail.com
+
 **Thanks for visiting! If you like it, please don't hesitate to give me a star and a follow. I always create free, open-source products here!**
+
 **That's a huge morale boost for a programmer like me :)**
