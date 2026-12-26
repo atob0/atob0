@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there, I'm ATob 👋
+Hello, I'm ATob. I am 13 years old and I enjoy programming and playing games.
 
-<!--
-**atob0/atob0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have about a few months of experience with C++.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Roadmap
+- [ ] Continue learning C++
+- [ ] Fill my contribution graph with helpful contributions.
+- [ ] Work on numerous real-world problem-solving projects.
+- [ ] Make friends, work in teams.
+### Social Medias
+- TikTok: @adonthelarper
+- Email: developer.atob@gmail.com
+**Thanks for visiting! If you like it, please don't hesitate to give me a star and a follow. I always create free, open-source products here!**
+**That's a huge morale boost for a programmer like me :)**
