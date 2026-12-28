@@ -11,7 +11,8 @@ I have about a few months of experience with C++.
 - [ ] Fill my contribution graph with helpful contributions.
 - [ ] Work on numerous real-world problem-solving projects.
 - [ ] Make friends, work in teams.
-### Social Medias
+### Social Media
+- Discord: @atob_zero
 - TikTok: @adonthelarper
 - Email: developer.atob@gmail.com
 
